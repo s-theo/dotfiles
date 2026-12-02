@@ -4,6 +4,7 @@
   "labels": ["dependencies"],
   "minimumReleaseAge": "1 day",
   "packageRules": [
+    { "matchManagers": ["nvm"], "matchPackageNames": ["node"], "minimumReleaseAge": "2 days" },
     { "bumpVersion": "prerelease", "matchPackageNames": ["vitepress"] },
     {
       "description": "Hold TypeScript 7 upgrades for manual approval",
