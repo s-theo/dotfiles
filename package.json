@@ -6,7 +6,7 @@
     "pull": "git fetch origin && git reset --hard origin/main"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10"
+    "@biomejs/biome": "^2.6.11"
   },
   "packageManager": "pnpm@12.29.0"
 }
