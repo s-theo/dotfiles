@@ -186,7 +186,7 @@ importers:
   .:
     devDependencies:
       '@biomejs/biome':
-        specifier: ^2.6.11
+        specifier: ^2.6.12
         version: 2.6.12
 
 packages:
